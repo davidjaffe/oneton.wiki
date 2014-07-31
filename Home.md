@@ -1,7 +1,9 @@
 Welcome to the oneton wiki!
 
 Question for me concerning git:  
-1. how to populate the repository?   
+1. how to populate the repository? 
+[gitting started]
+(http://stackoverflow.com/questions/4658606/import-existing-source-code-to-github)   
   `$ pwd  `  
   `/Users/djaffe/work/GIT  `  
   `$ git help init`  
