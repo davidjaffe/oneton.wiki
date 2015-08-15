@@ -7,4 +7,6 @@
    `  git remote add origin https://github.com/davidjaffe/oneton.git`     
    `  git pull origin master`     
    `  git push origin master`     
+
+Use first two steps when gitting a repository for the first time
  
