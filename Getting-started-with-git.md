@@ -8,5 +8,5 @@
    `  git pull origin master`     
    `  git push origin master`     
 
-Use first two steps when gitting a repository for the first time
+Use first two steps when gitting a repository for the first time, then 'git remote add...' followed by 'git pull...'
  
